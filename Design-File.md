@@ -56,7 +56,8 @@ pic
 **Test Equipment**
 
 * Tape Measure
-* Cardboard box
+* Cardboard box or toy car
+* Open area for maneuvering 
 
 **Test Procedures**
 

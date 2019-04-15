@@ -53,6 +53,10 @@ pic
 
 10. Upload the code to the RedBoard.
 
+**Design Decision Discussion**
+
+
+
 **Test Equipment**
 
 * Tape Measure

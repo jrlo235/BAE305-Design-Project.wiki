@@ -43,7 +43,7 @@ Upon testing with stationary cardboard and metal opponents, the device worked as
 
 ![4](https://user-images.githubusercontent.com/46796759/56538298-af931b80-6530-11e9-854b-b013d54868fd.jpg)
 
-6. Measure the distance between the end of the actuator and the support bar, and measure the distance from the end of the actuator to the front of the robot. Cut a lever arm the appropriate length and drill holes at the appropriate points (1 & 2).
+6. Measure the distance between the end of the actuator and the support bar, and measure the distance from the end of the actuator to the front of the robot. Cut a lever arm the appropriate length and drill holes at the appropriate points (1 & 2). Bolt the pieces together as shown, being sure not its still loose enough to allow rotation.
 
 ![5](https://user-images.githubusercontent.com/46796759/56538299-b02bb200-6530-11e9-9a13-02e287af0894.jpg)
 
@@ -71,7 +71,17 @@ Another improvement could involve implementing sturdier, more tractive wheels. T
 
 **Test Procedures**
 
-1. 
+1. Place the robot on the ground in front of a cardboard box and measure the distance with the tape measure.
+
+pic
+
+2. Plug the RedBoard into the laptop and read the serial port to make sure that the distance sensor is giving an accurate distance measurement.
+
+pic
+
+3. Using the remote move the robot towards the box at various different speeds, making sure that the lever arm activates each time. The distance used in the "if" statement of the code may need to be adjusted if the arm doesnt activate in time to strike the box. Notice the damage the robot does on the box.
+
+4. Run the robot full speed at the box. Make sure that all components stay intact and functional. If so, repeat with a sturdier opponent, such as a metal structure.
 
 **Results**
 

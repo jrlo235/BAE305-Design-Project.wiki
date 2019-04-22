@@ -4,7 +4,9 @@ By: Jared Looney & Jimmy Morelli
 
 **Summary**
 
+Our group chose to design an RC battle bot that has a number of defenses. The first is a wedge-like body made of sheet metal that acts as armor and has the potential to flip over opponents. The other is a steel lever arm that can move downward in a chopping motion and strike opponents. This lever arm is power by a linear actuator and motor. An ultrasonic distance sensor reads the distance of an opponent, relays the information to the RedBoard, which in turn activates the lever arm to strike when the opponent is in range.
 
+Upon testing with stationary cardboard and metal opponents, the device worked as expected. The lever arm struck down when it was within the range. The wedge body was also able to apply a large amount of force when driven into the opponent, while providing adequate protection. Further testing is need with moving opponents.
 
 **Materials**
 
@@ -16,7 +18,7 @@ By: Jared Looney & Jimmy Morelli
 * Sparkfun Ultrasonic Distance sensor
 * 12V push/pull motor driven actuator
 * Breadboard
-* Transistor
+* TIP120 Transistor
 * Tape Measure
 
 **Assembly Procedures**
@@ -49,13 +51,15 @@ pic
 
 9. Wire up the system using the wiring diagram below. When the output pin on the Redboard is triggered, the power will be sent through a transistor (TIP120) and 1k ohm resistor to boost the current and meet the requirements for the actuator motor. A 9V battery will be added in series to ensure the voltage requirements are met as well. The RedBoard will be powered with the battery pack.
 
-pic schemit
+![wire](https://user-images.githubusercontent.com/46796759/56526467-515b3e00-651a-11e9-8979-81d15c1faba3.JPG)
 
 10. Upload the code to the RedBoard.
 
 **Design Decision Discussion**
 
+Many of the decisions of the design were made based upon cost factors. This include the use of premade remote control system that came with the RC car. The project could be elaborated upon if a customized remote system was developed. The user would need to purchase a remote with at least 3-4 channels. They would need to program forward and reverse controls, as well as possible implementing a control to activate the lever arm. Our group decided not to go to this extent because of the high cost of one of these remotes.
 
+Another improvement could involve implementing sturdier, more tractive wheels. The current wheels are hard plastic and allow a large amount of slip, especially on slick surfaces. This can impair the speed and power of the robot when moving towards an opponent. Rubber wheels could be designed or purchased that would allow the robot to move faster and on a wider range of surfaces. Our group chose to stick with the current wheels because they were the cheapest option.
 
 **Test Equipment**
 

@@ -37,6 +37,7 @@ Upon testing with stationary cardboard and metal opponents, the device worked as
 4. Using the two mounting holes on the actuator, insert steel rods into the holes. Measure the distance from the mounting point on the robot to the steel rods. Cut another rod to the appropriate length and weld them together. Also weld the longer piece to the robot to fasten the actuator in place. See the image below.
 
 ![3](https://user-images.githubusercontent.com/46796759/56538297-af931b80-6530-11e9-8eda-f877deca371a.jpg)
+![6](https://user-images.githubusercontent.com/46796759/56538563-642d3d00-6531-11e9-93a4-90456b59a9d1.jpg)
 
 5. Cut and weld another steel rod to the robot body in front of the actuator that will serve as a support bar.
 

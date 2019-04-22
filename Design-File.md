@@ -47,9 +47,9 @@ pic
 
 8. Using Arduino program, develop the code for the sensor to read distances in front of the robot. See the code section of the repository for the code being used. The setup section should interpret the incoming sensor values and assign them to variable. The loop section uses an if statement that functions to send power to the actuator if the sensor reads a distance that is in the range of the lever arm.
 
-9. Wire up the system using the pinout below. The RedBoard will be powered with the battery pack.
+9. Wire up the system using the wiring diagram below. When the output pin on the Redboard is triggered, the power will be sent through a transistor (TIP120) and 1k ohm resistor to boost the current and meet the requirements for the actuator motor. A 9V battery will be added in series to ensure the voltage requirements are met as well. The RedBoard will be powered with the battery pack.
 
-pic
+pic schemit
 
 10. Upload the code to the RedBoard.
 

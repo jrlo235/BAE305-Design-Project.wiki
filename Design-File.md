@@ -25,25 +25,26 @@ Upon testing with stationary cardboard and metal opponents, the device worked as
 
 1. Disassemble RC car body from its frame. There should be various screws to remove and some cutting of the plastic may be necessary. 
 
-pic
+![1](https://user-images.githubusercontent.com/46796759/56538300-b02bb200-6530-11e9-9a26-a97af8ffad98.jpg)
 
 2. Measure dimensions of the RC car frame and wheel base. Make sure to note the locate of screw holes for fastening later.
 
 3. Cut the sheet metal to fit the frame, forming a wedge shape at the front wheels. Some welding may be necessary to fit multiples pieces of metal together. Drill out holes for screws at the correct points. See the image below.
 
-pic
+![2](https://user-images.githubusercontent.com/46796759/56538296-af931b80-6530-11e9-9f6d-5d33e6f1e9bd.jpg)
+![2 1](https://user-images.githubusercontent.com/46796759/56538301-b02bb200-6530-11e9-9285-e40fd7a6aa2b.jpg)
 
 4. Using the two mounting holes on the actuator, insert steel rods into the holes. Measure the distance from the mounting point on the robot to the steel rods. Cut another rod to the appropriate length and weld them together. Also weld the longer piece to the robot to fasten the actuator in place. See the image below.
 
-pic
+![3](https://user-images.githubusercontent.com/46796759/56538297-af931b80-6530-11e9-8eda-f877deca371a.jpg)
 
 5. Cut and weld another steel rod to the robot body in front of the actuator that will serve as a support bar.
 
-pic
+![4](https://user-images.githubusercontent.com/46796759/56538298-af931b80-6530-11e9-854b-b013d54868fd.jpg)
 
 6. Measure the distance between the end of the actuator and the support bar, and measure the distance from the end of the actuator to the front of the robot. Cut a lever arm the appropriate length and drill holes at the appropriate points (1 & 2).
 
-pic
+![5](https://user-images.githubusercontent.com/46796759/56538299-b02bb200-6530-11e9-9a13-02e287af0894.jpg)
 
 7. Mount distance sensor on the support bar.
 

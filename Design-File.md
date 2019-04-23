@@ -73,13 +73,14 @@ Another improvement could involve implementing sturdier, more tractive wheels. T
 
 1. Place the robot on the ground in front of a cardboard box and measure the distance with the tape measure.
 
-pic
+![IMG_0752](https://user-images.githubusercontent.com/46796759/56616645-dfebc000-65eb-11e9-8c94-8a4217d5d893.JPG)
+![IMG_0753](https://user-images.githubusercontent.com/46796759/56616646-dfebc000-65eb-11e9-8bad-8a320772c04d.JPG)
 
 2. Plug the RedBoard into the laptop and read the serial port to make sure that the distance sensor is giving an accurate distance measurement.
 
-pic
-
 3. Using the remote move the robot towards the box at various different speeds, making sure that the lever arm activates each time. The distance used in the "if" statement of the code may need to be adjusted if the arm doesnt activate in time to strike the box. Notice the damage the robot does on the box.
+
+![IMG_0754](https://user-images.githubusercontent.com/46796759/56616649-dfebc000-65eb-11e9-81a1-5b6e328fa648.JPG)
 
 4. Run the robot full speed at the box. Make sure that all components stay intact and functional. If so, repeat with a sturdier opponent, such as a metal structure.
 

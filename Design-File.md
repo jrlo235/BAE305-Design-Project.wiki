@@ -86,7 +86,15 @@ Another improvement could involve implementing sturdier, more tractive wheels. T
 
 **Results**
 
+The serial port was displaying accurate readings of the distance the box was in front of it. See the table below for some sample point we collected.
 
+pic
+
+The lever arm activated at the appropriate time when placed in front of the box. The "if" statement controlled to arm so that it would activate at 23 centimeters. This distance proved to be perfect for the capable striking distance. There was only a slight lag time because of the delay in the code. This delay was shortened and worked well.
+
+The robot maintained its structural integrity when driven full speed into the box, as well as a 2" x 4" piece of wood.
+
+pic
 
 **Discussion**
 

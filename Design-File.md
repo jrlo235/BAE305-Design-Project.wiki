@@ -98,3 +98,8 @@ The robot maintained its structural integrity when driven full speed into the bo
 
 **Discussion**
 
+Overall, the design is very functional. The remote control component is effective and it can accelerate, decelerate, and turn very quickly. The sheet metal wedge-shaped body is very sturdy, and can cause some serious damage to an opponent when driven full speed. The sensor is very accurate and reliable, even while moving forward. The lever arm activates when it should and strikes the opponent. It too is very sturdy.
+
+All that being said, there are still some limitations of the robot. The remote control only has a range of about 10 feet so you have to stay pretty close as you drive it. The linear actuator only has a stroke of a few centimeters. This means the lever arm doesnt have very much extension. Also the wheels do not have that much traction and slip frequently. The robot is limited to driving on rough surfaces like asphalt because of this.
+
+Because of these functions and limitations, the robot would work best in a smaller weight class in a battle bot competition. A lot of weight could be reduced by replacing the battery packs with smaller, more efficient batteries. In a smaller weight class, the robot would be much more sturdy than competitors and the lever arm could inflict more damage. However, the robot is still very functional at any weight class. It would be interesting to have another battle bot to test it against.
